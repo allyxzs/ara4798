@@ -1,0 +1,33 @@
+{
+ "n": 4798,
+ "name": "Theatre Production Guide",
+ "function": "Interactive theatre production guide with educational guidance, myths and truths and FAQs",
+ "palette": "#ffd670",
+ "layout": "proscenium",
+ "port": 47980,
+ "defaults": [
+  50.0,
+  12.5,
+  1.0,
+  10.0
+ ],
+ "result": [
+  37.5,
+  3.75,
+  22.5,
+  25.0
+ ],
+ "inputs": [
+  "Topics to learn (production tasks)",
+  "Topics already covered",
+  "Topics per week",
+  "Weeks of study"
+ ],
+ "outputs": [
+  "Topics left",
+  "Needed per week",
+  "Projected covered",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"24\" y=\"30\" width=\"72\" height=\"56\" rx=\"8\" fill=\"none\" stroke=\"#ffd670\" stroke-width=\"6\"/><path d=\"M24 48 h72 M42 30 v56 M78 30 v56\" stroke=\"#ffd670\" stroke-width=\"5\"/><circle cx=\"60\" cy=\"66\" r=\"7\" fill=\"#ffd670\"/></svg>"
+}
